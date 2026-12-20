@@ -1,10 +1,10 @@
 {
-  "run_id": "2026-12-20T15:50:51.932109+00:00",
+  "run_id": "2026-12-20T16:27:51.110212+00:00",
   "dataset_version": "module01_homework_v2",
   "method_version": "regex_tokenizer_v2",
   "model_version": "not_applicable_lab1",
   "split_version": "not_applicable_lab1",
-  "git_commit": "fa2b3f393f0b93025f42dfd5368f934a3aa30150",
+  "git_commit": "aa43197790f5860f7da9feaab3fcd4ed23b38bba",
   "python_version": "3.13.18",
   "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
   "input_file": "data/raw/homework_texts.csv",
