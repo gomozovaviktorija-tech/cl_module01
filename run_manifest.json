@@ -1,0 +1,27 @@
+{
+  "run_id": "2026-12-20T15:10:40.739267+00:00",
+  "dataset_version": "module01_homework_v2",
+  "method_version": "regex_tokenizer_v2",
+  "model_version": "not_applicable_lab1",
+  "split_version": "not_applicable_lab1",
+  "git_commit": "not_available",
+  "python_version": "3.13.18",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "input_file": "data/raw/homework_texts.csv",
+  "input_sha256": "4d063575a74974a455acc300ddb32c98bdb8b898302acf3fb714e2d7c1cedc78",
+  "config_file": "config.json",
+  "config_sha256": "8ec4a104a3d67b37bde4f07428212aa7d4d26fa281b3a5fdf8b2e897f552614c",
+  "code_file": "src/pipeline.py",
+  "code_sha256": "02641ec5e775578dc78f8605fe20d83a78d45ca26040910087b029a6b5f31565",
+  "tests_sha256": "d2d8a430d229a0dd0a1ddf2dbdb6400e4797e6035a400be335fb36094c6bf01e",
+  "environment_file": "environment.json",
+  "environment_sha256": "0c2e4ba6a2458d7c78b367395489a5f28f03c50a33b38ef1e7bbb3f14df8a0be",
+  "output_file": "outputs/homework_summary.csv",
+  "output_sha256": "99035518ebdbb221b40da99bf6d0790b3fcd4536f8d356c65183d78ca892ad6a",
+  "document_count": 24,
+  "parameters": {
+    "lowercase": true,
+    "keep_hyphenated": false,
+    "min_token_length": 1
+  }
+}
